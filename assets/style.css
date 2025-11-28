@@ -1,0 +1,576 @@
+body{
+    background-color: #ffffff;
+    margin: 0;
+    font-family: "Quicksand", sans-serif;
+}
+
+header{
+    background-color: #000000;
+    color: white;
+
+    font-family: "EB Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    padding: 1rem;
+    text-align: center;
+
+    /*height: 4.3rem;*/
+}
+
+.izquierda{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.derecha{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.iconos{
+    background-color: #000000;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px; 
+}
+
+.iconos:hover{
+    background-color: rgba(255, 255, 255, 0.212);
+}
+
+
+
+.frase{
+    font-family: "Quicksand", sans-serif;
+    font-weight: 100;
+}
+
+.nombre_marca{
+    margin-top: -20px;
+    display: flex;
+    justify-content: space-between; /* imagen izquierda, botón derecha */
+    align-items: center;           /* centra verticalmente */
+}
+
+.titulos{
+    font-family: "Merriweather", serif;
+    font-weight: 500;
+}
+
+nav {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0.5rem;
+    flex-wrap: wrap;
+    border-radius: 0.5rem;
+    height: 1.5rem;
+    
+}
+
+.menu {
+    position: relative;
+    display: inline-block;
+}
+
+.menu button {
+    background-color: white;
+    color: black;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    height: 1.5rem;
+
+    display: flex;
+    align-items: center;
+    
+}
+
+.menu button:hover {
+    background-color: #0000000e;
+}
+
+/* ==== Submenús ==== */
+.menu-content {
+    display: none;
+    position: absolute;
+    background-color: #f9fafb;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 0.5rem;
+    z-index: 1; /*es para que cuando se muesten, esten encima de todo*/
+}
+
+.menu-content a {
+    color: #111827;
+    padding: 0.8rem 1rem;
+    display: block;
+    text-decoration: none;
+    font-family: "Quicksand", sans-serif;
+}
+
+.menu-content a:hover {
+    background-color: #e5e7eb;
+}
+
+.menu:hover .menu-content {
+    display: block;
+}
+
+/* ==== Secciones ==== */
+main {
+    padding: -1rem;
+    text-align: center;
+}
+
+.seccion {
+    display: none;
+    /*background-color: white;*/
+    padding: 2rem;
+    margin: 1rem auto;
+    border-radius: 1rem;
+    /*box-shadow: 0 2px 10px rgba(0,0,0,0.1);*/
+    min-width: 800px;
+}
+
+.seccion.activa {
+    display: block;
+}
+
+footer{
+    background-color: #00000005;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+}
+
+/* -----------------------------------------------SECCIONES----------------------------------*/
+
+#temporada {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* mínimo alto de una pantalla */
+  transition: background-color 0.6s ease-in-out;
+  z-index: 0;  
+  border: none;
+  color: white;
+}
+
+s_temporada{
+    width: 100%;
+}
+
+temporada_subsection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.temporada_perfume{
+    padding: 5rem;
+}
+
+.temporada_info{
+    padding: 1rem;
+}
+
+.estilo_info_temp{
+    padding: 4rem;
+}
+
+.btn_temp{
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border-radius: 0.5rem;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+    width: 8rem;
+    height: 1.5rem;
+}
+
+.btn_temp:hover{
+    background-color: #f1ebebec;
+}
+
+derecha_t{
+    display: flex;
+    justify-content: flex-start; /* imagen izquierda, botón derecha */
+    align-items: center;           /* centra verticalmente */
+}
+
+/* DIV PARA CADA PERFUME*/
+
+.perfume{
+    border-radius: 1rem;
+    width: 25rem;
+}
+
+.perfume_carrito{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 0.5rem;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+    width: 8rem;
+    height: 1.5rem;
+}
+
+.perfume_carrito:hover{
+    background-color: #000000c7;
+}
+
+.perfume_boton{
+    border: none;
+    background:none;
+    outline: none;
+    text-decoration: none;
+}
+
+.perfume_boton:hover{
+    outline: auto;
+}
+
+.nombre_p{
+    font-family: "Merriweather", serif;
+}
+
+.precio{
+    font-family: "Merriweather", serif;
+}
+
+.blend-multiply {
+  mix-blend-mode: multiply;
+}
+
+/* DIV PARA CADA LÍNEA DE PERFUME*/
+
+.perfumes{
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.info{
+    width: 800px;
+}
+
+.btn_per_sec{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border-radius: 0.5rem;
+    font-family: "Quicksand", sans-serif;
+    border: none;
+    width: 8rem;
+    height: 1.5rem;
+}
+
+.btn_per_sec:hover{
+    background-color: #000000cb;
+}
+
+/* -----------------------------------------------CARRUSEL----------------------------------*/
+/* Reset básico del contenedor */
+.slide {
+    position: relative;
+    box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.64);
+    margin-top: 26px;
+    overflow: visible;
+    width: 400px;
+    height: 350px;
+    margin: 50px auto; 
+    perspective: 1000px;
+}
+
+/* Contenedor de la Tira de Imágenes (pista de deslizamiento) */
+.slide-inner {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease-out;
+    transform-style: preserve-3d;
+}
+
+/* Estilos para cada Diapositiva (Ítem) */
+.slide-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease-out, z-index 0.6s step-end;
+    opacity: 0.5; /* Opacidad inicial para los laterales */
+}
+
+.slide-item img {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+/* --- LÓGICA DE TRANSFORMACIÓN PARA 5 ITEMS --- */
+
+/* Slide 1 Activo */
+#slide-1:checked ~ .slide-inner .slide-item:nth-child(1) { transform: translateX(0) scale(1.1); z-index: 10; opacity: 1; }
+#slide-1:checked ~ .slide-inner .slide-item:nth-child(2) { transform: translateX(100%) scale(0.9); z-index: 5; }
+#slide-1:checked ~ .slide-inner .slide-item:nth-child(5) { transform: translateX(-100%) scale(0.9); z-index: 5; }
+
+/* Slide 2 Activo */    
+#slide-2:checked ~ .slide-inner .slide-item:nth-child(2) { transform: translateX(0) scale(1.1); z-index: 10; opacity: 1; }
+#slide-2:checked ~ .slide-inner .slide-item:nth-child(1) { transform: translateX(-100%) scale(0.9); z-index: 5; }
+#slide-2:checked ~ .slide-inner .slide-item:nth-child(3) { transform: translateX(100%) scale(0.9); z-index: 5; }
+
+/* Slide 3 Activo */
+#slide-3:checked ~ .slide-inner .slide-item:nth-child(3) { transform: translateX(0) scale(1.1); z-index: 10; opacity: 1; }
+#slide-3:checked ~ .slide-inner .slide-item:nth-child(2) { transform: translateX(-100%) scale(0.9); z-index: 5; }
+#slide-3:checked ~ .slide-inner .slide-item:nth-child(4) { transform: translateX(100%) scale(0.9); z-index: 5; }
+
+/* Slide 4 Activo */
+#slide-4:checked ~ .slide-inner .slide-item:nth-child(4) { transform: translateX(0) scale(1.1); z-index: 10; opacity: 1; }
+#slide-4:checked ~ .slide-inner .slide-item:nth-child(3) { transform: translateX(-100%) scale(0.9); z-index: 5; }
+#slide-4:checked ~ .slide-inner .slide-item:nth-child(5) { transform: translateX(100%) scale(0.9); z-index: 5; }
+
+/* Slide 5 Activo */
+#slide-5:checked ~ .slide-inner .slide-item:nth-child(5) { transform: translateX(0) scale(1.1); z-index: 10; opacity: 1; }
+#slide-5:checked ~ .slide-inner .slide-item:nth-child(4) { transform: translateX(-100%) scale(0.9); z-index: 5; }
+#slide-5:checked ~ .slide-inner .slide-item:nth-child(1) { transform: translateX(100%) scale(0.9); z-index: 5; }
+
+/* --- FIN LÓGICA DE TRANSFORMACIÓN --- */
+
+
+/* AJUSTE PARA CONTROLES FIJOS EN LA PÁGINA */
+.slide-open { display: none; }
+
+/* Contenedor que fija los botones al viewport */
+.slide-controls-fixed {
+    position: static;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100vh; /* OCUPA TODA LA ALTURA DE LA VENTANA */
+    pointer-events: none;
+    z-index: 99;
+}
+
+/* ESTILOS DE LOS BOTONES */
+.slide-control {
+    background: rgba(0, 0, 0, 0.28);
+    border-radius: 50%; color: #fff; cursor: pointer;
+    display: none; 
+    font-size: 40px; height: 60px; line-height: 55px;
+    position: absolute; top: 50%;
+    transform: translate(0, -50%);
+    text-align: center; width: 60px; z-index: 15;
+    pointer-events: auto;
+}
+
+.slide-control.prev { left: 20px; } 
+.slide-control.next { right: 20px; }
+
+.slide-control:hover {
+    background: rgba(0, 0, 0, 0.8);
+    color: #aaaaaa;
+}
+
+/* ESTILOS DE INDICADORES */
+.slide-indicador {
+    list-style: none; margin: 0; padding: 0;
+    position: absolute; bottom: -40px; left: 0; right: 0;
+    text-align: center; z-index: 10;
+}
+.slide-indicador li { display: inline-block; margin: 0 5px; }
+.slide-circulo { color: #828282; cursor: pointer; display: block; font-size: 35px; }
+.slide-circulo:hover { color: #aaaaaa; }
+
+/* Coloreado del indicador activo */
+#slide-1:checked ~ .control-1 ~ .slide-indicador li:nth-child(1) .slide-circulo,
+#slide-2:checked ~ .control-2 ~ .slide-indicador li:nth-child(2) .slide-circulo,
+#slide-3:checked ~ .control-3 ~ .slide-indicador li:nth-child(3) .slide-circulo,
+#slide-4:checked ~ .control-4 ~ .slide-indicador li:nth-child(4) .slide-circulo,
+#slide-5:checked ~ .control-5 ~ .slide-indicador li:nth-child(5) .slide-circulo {
+    color: #428bca;
+}
+
+/* -----------------------------------------------LLUVIA DE PARTICULAS----------------------------------*/
+
+canvas {
+
+    position: fixed;       
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;   /* El mouse pasa a través del canvas */
+    z-index: -1;             /* Se mantiene detrás de otros elementos */
+    background: transparent; /* Fondo invisible */
+}
+
+/* -----------------------------------------------MODO LECTURA----------------------------------*/
+
+/* Estilo modo lectura (oscuro) */
+.modo-lectura {
+    background-color: rgba(0, 0, 0, 0.473);
+
+}
+
+/* -----------------------------------------------TRADUCTOR----------------------------------*/
+/* === Traductor === */
+.traductor {
+    top: 15px;
+    right: 15px;
+    background-color: #ffffff;
+    padding: 8px 10px;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+/* -----------------------------------------------ASIDE----------------------------------*/
+
+
+#settings-bar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 0;
+    background-color: white;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1);
+    transform: translateX(300px); /* es para ocultarlo */
+    transition: transform 0.3s ease-in-out;
+    z-index: 100;
+    padding: 2rem;
+    overflow-y: auto; /* Scroll */
+    
+    flex-direction: column; /* Coloca los hijos en columna */
+}
+#settings-bar.open {
+    transform: translateX(0);
+    width: 500px;
+}
+
+
+.icono_aside{
+    background-color: #000000;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px; 
+}
+
+.icono_aside:hover{
+    background-color: rgba(0, 0, 0, 0.582);
+}
+
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+
+aside{
+    overflow-y: auto;  
+}
+
+fieldset input{
+    border: none;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-bottom: 2px solid;
+    outline: none;
+}
+
+fieldset{
+    border: none;
+}
+
+.aside_butt{
+    border: none;
+    font-family: "Quicksand", sans-serif;
+    background-color: #000000;
+    color: white;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    height: 1.5rem;   
+    
+    display: flex;
+    align-items: center;    
+}
+
+.aside_butt:hover{
+    background-color:rgba(0, 0, 0, 0.582);
+}
+
+table{
+    padding: 5rem;
+}
+
+.hidden {
+    display: none !important; /* Asegura que se oculte */
+}
+
+/* Opcional: Si quieres que el botón de registro desaparezca después */
+#inicio_secion {
+    transition: opacity 0.3s ease-in-out; 
+}
+
+/* -----------------------------------------------BARRA DE BUSQUEDA-RECONOCIMIENTO DE VOZ----------------------------------*/
+.search_input{  /*HERE__________________________________________________________________________________________________________________________*/
+    border: none;
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    
+    width: 0;
+    border-bottom: 2px solid transparent;
+    transition: width 0.3s ease;
+
+}
+
+.abrir{
+    width: 500px;          /* Largo de la línea cuando se abre */
+    border-bottom-color: white;
+    outline: none;
+}
+
+.microfono{
+    background-color: #000000;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px; 
+    display: none;
+}
+
+.microfono:hover{
+    background-color: rgba(255, 255, 255, 0.212);
+}
+
+.microfono_abierto{
+    display: block;
+}
+
+.microfono_cerrado{
+    display: none;
+}
+
+.holi{
+    display: flex;
+    align-items: center;        /* centra verticalmente */
+    gap: 10px;  
+}
+
+/* -----------------------------------------------BARRA DE BUSQUEDA-RECONOCIMIENTO DE VOZ----------------------------------*/
+/*HERE__________________________________________________________________________________________________________________________*/
+
+

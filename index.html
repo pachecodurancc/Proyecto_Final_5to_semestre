@@ -1,0 +1,2090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+
+    <!--Tipografías titulo-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <title>Crystal Moments</title>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+<body>
+    <header>
+        <div class="nombre_marca">
+            <img src="assets/logo_cm.png" alt="Logo" width="150" class="izquierda">
+            <div class="head">
+                <input type="text" class="search_input"  id="search-input">
+                <button class="microfono" id="start-btn">
+                    <audio id="audio" src="assets/microfono.mp3" preload="auto"></audio>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 19v3m7-12v2a7 7 0 0 1-14 0v-2"/><rect width="6" height="13" x="9" y="2" rx="3"/></g></svg>
+                </button>
+                <button class="iconos" id="search-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg>
+                </button>            
+                <button class="iconos" onclick="toggleSettingsBar()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 10a4 4 0 0 1-8 0M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></g></svg>
+                </button>
+                <button class="iconos" id="modoLecturaBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><path fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 7v14m-9-3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4a4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3a3 3 0 0 0-3-3z"/></svg>
+                </button>  
+                
+            </div>
+           
+        </div>
+
+        <nav>
+            <!-- 1 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('inicio')">Inicio</button>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>
+
+            <!-- 2 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('temporada')">Temporada</button>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>
+            
+            <!-- 3 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('exclusivos')">Exclusivos</button>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>            
+
+            <!-- 4 -->
+            <div class="menu">
+            <button>Colecciones</button>
+            <div class="menu-content">
+                <a href="#" onclick="mostrarSeccion('combos')">Combos</a>
+                <a href="#" onclick="mostrarSeccion('primavera')">Primavera</a>
+                <a href="#" onclick="mostrarSeccion('verano')">Verano</a>
+                <a href="#" onclick="mostrarSeccion('otoño')">Otoño</a>
+            </div>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>
+
+            <!-- 5 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('dama')">Dama</button>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>
+
+            <!-- 6 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('caballero')">Caballero</button>
+            </div>
+            <span style="border-left:2px solid #00000044; margin:0 10px; height: 1.4rem;"></span>
+
+            <!-- 7 -->
+            <div class="menu">
+            <button onclick="mostrarSeccion('nosotros')">Nosotros</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div id="google_translate_element" class="traductor derecha"></div>
+        <!-- SECCION INICIO_________________________________________________________________________________________________________________________________ -->
+        <section id="inicio" class="seccion activa info">
+        <h2 class="titulos">Momentos que Perduran</h2>
+        <div class="slide">
+            <input class="slide-open" type="radio" id="slide-1" name="slide" aria-hidden="true" hidden="" checked="checked">
+            <input class="slide-open" type="radio" id="slide-2" name="slide" aria-hidden="true" hidden="">
+            <input class="slide-open" type="radio" id="slide-3" name="slide" aria-hidden="true" hidden="">
+            <input class="slide-open" type="radio" id="slide-4" name="slide" aria-hidden="true" hidden="">
+            <input class="slide-open" type="radio" id="slide-5" name="slide" aria-hidden="true" hidden="">
+
+            <div class="slide-inner">
+                <div class="slide-item">
+                    <img src="assets/perfumes_exclusivos/pme3.jpg" alt="Diapositiva 1: Embedding API">
+                </div>
+                <div class="slide-item">
+                    <img src="assets/perfumes_exclusivos/phe1.jpeg" alt="Diapositiva 2: PostgreSQL Copy">
+                </div>
+                <div class="slide-item">
+                    <img src="assets/perfumes_exclusivos/pme2.jpeg" alt="Diapositiva 3: Guardar CSV">
+                </div>
+                <div class="slide-item">
+                    <img src="assets/perfumes_exclusivos/phe2.jpeg" alt="Diapositiva 4: Placeholder Rojo">
+                </div>
+                <div class="slide-item">
+                    <img src="assets/perfumes_exclusivos/phe3.jpg" alt="Diapositiva 5: Placeholder Verde"> <!--FALATA IMAGEN AQUÍ-->
+                </div>
+            </div>
+
+            <ol class="slide-indicador">
+                <li><label for="slide-1" class="slide-circulo">•</label></li>
+                <li><label for="slide-2" class="slide-circulo">•</label></li>
+                <li><label for="slide-3" class="slide-circulo">•</label></li>
+                <li><label for="slide-4" class="slide-circulo">•</label></li>
+                <li><label for="slide-5" class="slide-circulo">•</label></li>
+            </ol>
+            <div class="slide-controls-fixed">
+                <label for="slide-5" class="slide-control prev control-1">‹</label>
+                <label for="slide-2" class="slide-control next control-1">›</label>
+                <label for="slide-1" class="slide-control prev control-2">‹</label>
+                <label for="slide-3" class="slide-control next control-2">›</label>
+                <label for="slide-2" class="slide-control prev control-3">‹</label>
+                <label for="slide-4" class="slide-control next control-3">›</label>
+                <label for="slide-3" class="slide-control prev control-4">‹</label>
+                <label for="slide-5" class="slide-control next control-4">›</label>
+                <label for="slide-4" class="slide-control prev control-5">‹</label>
+                <label for="slide-1" class="slide-control next control-5">›</label>
+            </div>             
+        </div>
+
+
+        <p>Perfumes Exclusivos</p>
+        <br>
+        <h2 class="titulos">Objetivo</h2>
+        <p>Crystal Moments es una tienda en línea dedicada a ofrecer perfumes exclusivos y de alta gama, 
+            diseñados para aquellos que buscan experiencias sensoriales únicas. Con una cuidadosa selección de 
+            fragancias de lujo, cada perfume de nuestra colección está pensado para transformar momentos 
+            cotidianos en recuerdos inolvidables, brindando elegancia, sofisticación y distinción en cada botella. 
+            En Crystal Moments, cada fragancia es mucho más que un perfume; es una celebración del arte de la perfumería.</p>
+        <br>
+        <h2 class="titulos">Notas de Fragancia Exclusivas</h2>
+        <p>En Crystal Moments , nos enorgullece ofrecer una variedad de notas de fragancia que evocan emociones y recuerdos inolvidables. Nuestras fragancias exclusivas incluyen:
+
+        - Notas Dulces y Especiadas: Vainilla y canela, que aportan un toque cálido y acogedor
+        - Aromas Frescos y Frutales: Notas frescas y frutales que evocan la sensación de un día de primavera
+        - Amaderado y Ámbar: Un toque de madera y ámbar que aporta profundidad y sofisticación
+        - Notas Florales y Dulces: Miel y lavanda, que agregan un toque de elegancia y feminidad
+
+        Nuestras fragancias están diseñadas para ser únicas y memorables, perfectas para aquellos que buscan una experiencia olfativa excepcional.</p>
+        </section>
+
+        <!-- SECCION TEMPORADA_________________________________________________________________________________________________________________________________ -->
+        <section id="temporada" class="seccion s_temporada">
+        <canvas id="Canvas"></canvas> 
+        <section id="uno" class="temporada_inv temporada_perfume">
+            <h2 class="titulos">Invierno <br>Una Estación de Sensaciones y Recuerdos</h2>
+            <br>
+            <p>En Crystal Moments by CM, creemos que cada estación del año tiene su propia esencia y personalidad, y que los perfumes pueden transportarnos a lugares y momentos inolvidables. El invierno, con su mística y su encanto, es el momento perfecto para envolvernos en fragancias cálidas y acogedoras que nos recuerden la magia de la temporada.
+                <br><br> La nieve cae suavemente, cubriendo todo con un manto blanco y puro. El aire es fresco y limpio, y el sonido de las risas y las conversaciones se mezcla con el crujido de la nieve bajo los pies. Es un momento de reflexión, de conexión con los seres queridos y de disfrutar de las pequeñas cosas de la vida.
+                <br><br> En esta sección, te presentamos nuestra colección de perfumes de invierno, diseñados para capturar la esencia de la estación más fría del año. Nuestras fragancias están inspiradas en la calidez del hogar, la magia de la nieve y la alegría de las fiestas. Desde notas amaderadas y especiadas hasta aromas florales y cítricos, nuestros perfumes de invierno te harán sentir como si estuvieras envuelto en un abrazo cálido y acogedor.
+                <br><br> Déjate envolver por la magia del invierno y descubre nuestros perfumes exclusivos, diseñados para hacer que esta temporada sea inolvidable.</p>   
+            <br>        
+        </section> 
+        <section id="dos" class="temporada_inv derecha temporada_perfume">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FARES AL-OUD</p>
+                <p>Este perfume es una fragancia masculina que contiene canela con moras, por lo que le da un rico aroma perfecto para navidad</p>                
+                <p class="precio">$10,000</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>
+            <img  src="assets/perfues_temporada/pht1.jpg" alt="Perfume de Temporada Hombre" width="500">           
+        </section> 
+        <section id="tres" class="temporada_inv derecha temporada_perfume">
+            <img  src="assets/perfues_temporada/pmt1.jpg" alt="Perfume de Temporada Hombre" width="500"> 
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ALMAS AL-SHITA</p>
+                <p>Una fragancia floral y oriental que evoca feminidad audaz y refinada,
+                    con notas de bergamota,rosa y jazmin </p>                
+                <p class="precio">$12,300</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>                   
+        </section> 
+        <section id="cuatro" class="temporada_inv derecha temporada_perfume">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">SAHAR AL LAYI</p>
+                <p>Un perfume intenso y sotisficado con notas de cuero,cardamomo y jazmin arabe,
+                    ideal para la noche
+                </p>                
+                <p class="precio">$16,699</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>
+            <img  src="assets/perfues_temporada/pht2.jpg" alt="Perfume de Temporada Hombre" width="500">           
+        </section>   
+        <section id="cinco" class="temporada_inv derecha temporada_perfume">
+            <img  src="assets/perfues_temporada/pmt2.jpg" alt="Perfume de Temporada Hombre" width="500"> 
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ALMA A SHITA</p>
+                <p>Este perfume femenino es suave y envolvente,con frutas tropicales y vainilla</p>                
+                <p class="precio">$5,999</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>                   
+        </section>   
+        <section id="seis" class="temporada_inv derecha temporada_perfume">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">NORBIS</p>
+                <p>Este perfume masculino es intenso y misterioso,con criticos y especias orientales</p>                
+                <p class="precio">$9,599</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>
+            <img  src="assets/perfues_temporada/pht3.jpg" alt="Perfume de Temporada Hombre" width="500">           
+        </section> 
+        <section id="siete" class="temporada_inv derecha temporada_perfume">
+            <img  src="assets/perfues_temporada/pmt3.jpg" alt="Perfume de Temporada Hombre" width="500"> 
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AURA GLACIALE</p>
+                <p>Este perfume femenino es sotisficado,con azafran y jazmin</p>                
+                <p class="precio">$10,0000</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>                   
+        </section>    
+        <section id="ocho" class="temporada_inv derecha temporada_perfume">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">BRUMAL</p>
+                <p>Este perfume masculino es audaz y vibrante con notas de trufa negra,orquidea y especias,
+                    ideal para eventos nocturnos
+                </p>                
+                <p class="precio">$15,500</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>
+            <img  src="assets/perfues_temporada/pht4.jpg" alt="Perfume de Temporada Hombre" width="500">           
+        </section>   
+        <section id="nueve" class="temporada_inv derecha temporada_perfume">
+            <img  src="assets/perfues_temporada/pmt4.jpg" alt="Perfume de Temporada Hombre" width="500"> 
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRISTAL GLACE</p>
+                <p>Este perfume femenino es un clasico cautivador con notas de vainilla,almendra y jazmin,
+                    ideal para noches invernales,nuestro perfume de la casa crystal moments
+                </p>                
+                <p class="precio">$17,499</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>                   
+        </section> 
+        <section id="diez" class="temporada_inv derecha temporada_perfume">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL GLACE 111</p>
+                <p>Un perfume unisex con notas de sandalo,cedro y pachuli,ideal para quienes buscan 
+                    una fragancia exclusiva y sotisficada
+                </p>                
+                <p class="precio">$13,000</p>
+                <button class="btn_temp">Añadir al Carrito</button>
+            </div>
+            <img  src="assets/perfues_temporada/pmt5.jpg" alt="Perfume de Temporada Hombre" width="500">           
+        </section>                                               
+        </section>
+
+        <!-- SECCION EXCLUSIVOS_________________________________________________________________________________________________________________________________ -->
+        <section id="exclusivos" class="seccion">
+        <h2 class="titulos">Exclusivos</h2>
+        <p>Eleva tu esencia a un nivel superior con nuestros perfumes exclusivos de <br> crystal moments,
+            las creaciones mas lujosas y sotisficadas de nuestra coleccion
+        </p>
+        <h2 class="titulos">Dama</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE1')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/pme1.jpeg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ZAHRA AL-UNUTHA</p>
+                <p>Flower de panayun</p>
+                <p class="precio">$18,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE2')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/pme2.jpeg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ZAHRA AL-FAJR</p>
+                <p>Eau de parfum floral</p>
+                <p class="precio">$13,399</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE3')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/pme3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">LAYLA MIN AD-DHAB</p>
+                <p>Eau de parfum floral</p>
+                <p class="precio">$10,299</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <h2 class="titulos">Caballero</h2>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE4')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/phe1.jpeg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL LAYL</p>
+                <p>Eau de parfum desert nights</p>
+                <p class="precio">$14,599</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE5')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/phe2.jpeg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL OUD</p>
+                <p>Jewel of nights eau de parfum</p>
+                <p class="precio">$16,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P6 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peE6')">
+                    <img class="blend-multiply" src="assets/perfumes_exclusivos/phe3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ZAHRA AL LAYLAK</p>
+                <p>Eau de parfum pleral oneental</p>
+                <p class="precio">$19,299</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        </section>
+
+        <!-- SECCIONES POR PERFUMES-EXCLUSIVOS_________________________________________________________________________________________________________________________________ -->        
+        <section id="peE1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ZAHRA AL-UNUTHA</p>
+                <p>Flower de panayun </p>                
+                <p class="precio">$18,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/pme1.jpeg" alt="Perfume de Temporada Hombre" width="500">       
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_pme1.mp4" type="video/mp4">
+            </video>      
+        </section>
+        <section id="peE2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ZAHRA AL-FAJR</p>
+                <p>Eau de parfum floral  </p>                
+                <p class="precio">$13,399</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/pme2.jpeg" alt="Perfume de Temporada Hombre" width="500">    
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_pme2.mp4" type="video/mp4">
+            </video>                      
+        </section>
+        <section id="peE3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">LAYLA MIN AD-DHAB</p>
+                <p>Eau de parfum floral</p>
+                <p class="precio">$10,299</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/pme3.jpg" alt="Perfume de Temporada Hombre" width="500"> 
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_pme3.mp4" type="video/mp4">
+            </video>             
+        </section>
+        <section id="peE4" class="seccion">
+            <div class="estilo_info_temp">
+                 <p class="nombre_p temporada_info">AL LAYL</p>
+                <p>Eau de parfum desert nights</p>
+                <p class="precio">$14,599</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/phe1.jpeg" alt="Perfume de Temporada Hombre" width="500">  
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_phe1.mp4" type="video/mp4">
+            </video>            
+        </section>
+        <section id="peE5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL OUD</p>
+                <p>Jewel of nights eau de parfum</p>
+                <p class="precio">$16,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/phe2.jpeg" alt="Perfume de Temporada Hombre" width="500">  
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_phe2.mp4" type="video/mp4">
+            </video>            
+        </section>
+        <section id="peE6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ZAHRA AL LAYLAK</p>
+                <p>Eau de parfum pleral oneental</p>
+                <p class="precio">$19,299</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_exclusivos/phe3.jpg" alt="Perfume de Temporada Hombre" width="500">     
+            <video autoplay loop muted playsinline width="900">
+                <source src="assets/perfumes_exclusivos/v_pe/v_phe3.mp4" type="video/mp4">
+            </video>         
+        </section>
+
+        <!-- SUBSECCIONES COLECCIONES__________________________________________________ -->
+        <!-- SECCION COMBOS_________________________________________________________________________________________________________________________________ -->
+        <section id="combos" class="seccion">
+        <h2 class="titulos">Combos</h2>
+        <p>Armoniza tus sentidos con nuestros combos de perfumes,donde la elegancia
+          <br>  se conjuga en plural.Crea un universo olfativo unico,diseñado a tu medida.</p>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec1')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">MASALAT Y HOUSIN AL-WEHAM</p>
+                <p>Eau de parfum nocturne</p>
+                <p class="precio">$21,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec2')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">QUEEN AND SULTAN</p>
+                <p>Floral-amber y Oud-spice</p>
+                <p class="precio">$26,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec3')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ESSENCES OF NATURE</p>
+                <p>Rue de la vision y Terre verte</p>
+                <p class="precio">$20,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec4')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">DUAL ELEGANCE</p>
+                <p>Intense shadow y Purple aura</p>
+                <p class="precio">$21,599</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec5')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ARABIAN JEWELS</p>
+                <p>Rubi oriental y Safiro nocturno</p>
+                <p class="precio">$30,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P6 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec6')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco6.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FUSION OF ESSENCES</p>
+                <p>Essences de parfum y Jewel of nights</p>
+                <p class="precio">$27,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P7 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec7')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco7.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">DUALITE</p>
+                <p>Prestige y Layla adh</p>
+                <p class="precio">$18,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P8 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec8')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco8.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ISHQ</p>
+                <p>Leylat y Sahar</p>
+                <p class="precio">$37,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P9 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec9')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco9.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">STARLIGHT</p>
+                <p>La chic feminin y Noir decision</p>
+                <p class="precio">$22,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>     
+        
+        <div class="perfumes">
+            <!-- P10 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec10')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco10.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">MAJLIS AL OUD</p>
+                <p>Amir al nox y Al qasr</p>
+                <p class="precio">$75,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P11 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec11')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco11.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">LAYLAT AL MABROUK</p>
+                <p>Amira y Amir</p>
+                <p class="precio">$50,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P12 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec12')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco12.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL HARAM AL QASR</p>
+                <p>Eau de parfum orientale</p>
+                <p class="precio">$80,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div> 
+        
+        <div class="perfumes">
+            <!-- P13 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec13')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco13.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS COLLECTION 111</p>
+                <p>Eau de parfum crystal nights</p>
+                <p class="precio">$75,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P14 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec14')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco14.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL DESIRE</p>
+                <p>Eau de parfum crystal nights</p>
+                <p class="precio">$78,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>   
+            <!-- P15 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pec15')">
+                    <img class="blend-multiply" src="assets/perfumes_combos/pco15.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FEMME DE LUXE COLLETION 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$77,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>                     
+        </div>        
+        </section>
+
+
+        <!-- SECCIONES POR PERFUMES-COMBOS_________________________________________________________________________________________________________________________________ -->        
+        <section id="pec1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">MASALAT Y HOUSIN AL-WEHAM</p>
+                <p>Eau de parfum nocturne</p>
+                <p class="precio">$21,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p tempo temporada_info">QUEEN AND SULTAN</p>
+                <p>Floral-amber y Oud-spice</p>
+                <p class="precio">$26,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec3" class="seccion">
+            <div class="estilo_info_temp">
+                 <p class="nombre_p temporada_info">ESSENCES OF NATURE</p>
+                <p>Rue de la vision y Terre verte</p>
+                <p class="precio">$20,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">DUAL ELEGANCE</p>
+                <p>Intense shadow y Purple aura</p>
+                <p class="precio">$21,599</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec5" class="seccion">
+            <div class="estilo_info_temp">
+                 <p class="nombre_p temporada_info">ARABIAN JEWELS</p>
+                <p>Rubi oriental y Safiro nocturno</p>
+                <p class="precio">$30,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FUSION OF ESSENCES</p>
+                <p>Essences de parfum y Jewel of nights</p>
+                <p class="precio">$27,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco6.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">DUALITE</p>
+                <p>Prestige y Layla adh</p>
+                <p class="precio">$18,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco7.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec8" class="seccion">
+            <div class="estilo_info_temp">
+                 <p class="nombre_p temporada_info">ISHQ</p>
+                <p>Leylat y Sahar</p>
+                <p class="precio">$37,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco8.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec9" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">STARLIGHT</p>
+                <p>La chic feminin y Noir decision</p>
+                <p class="precio">$22,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco9.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">MAJLIS AL OUD</p>
+                <p>Amir al nox y Al qasr</p>
+                <p class="precio">$75,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco10.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec11" class="seccion">
+            <div class="estilo_info_temp">
+                  <p class="nombre_p temporada_info">LAYLAT AL MABROUK</p>
+                <p>Amira y Amir</p>
+                <p class="precio">$50,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco11.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec12" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL HARAM AL QASR</p>
+                <p>Eau de parfum orientale</p>
+                <p class="precio">$80,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco12.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec13" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS COLLECTION 111</p>
+                <p>Eau de parfum crystal nights</p>
+                <p class="precio">$75,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco13.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec14" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL DESIRE</p>
+                <p>Eau de parfum crystal nights</p>
+                <p class="precio">$78,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco14.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pec15" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FEMME DE LUXE COLLETION 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$77,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_combos/pco15.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+
+        <!-- SECCION PRIMAVERA_________________________________________________________________________________________________________________________________ -->
+        <section id="primavera" class="seccion">
+        <h2 class="titulos">Primavera</h2>
+        <p>Renueva tu estilo con nuestras fragancias de temporada,frescas y vibrantes <br>
+        como la primavera misma</p>
+        <h2 class="titulos">Dama</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep1')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FLEUR ECLAT</p>
+                <p>Parfum printanier</p>
+                <p class="precio">$5,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep2')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AURA PRINTANIERE</p>
+                <p>Parfum de lux</p>
+                <p class="precio">$6,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep3')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ECLAT DE ROSE</p>
+                <p>Parfum du printemps</p>
+                <p class="precio">$4,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep4')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$8,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep5')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>        
+
+        <h2 class="titulos">Caballero</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep6')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/php1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep7')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/php2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL HARAMAIN AMBER OUD ROUGE</p>
+                <p>Oud al-fares-elixir printanier</p>
+                <p class="precio">$8,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep8')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/php3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL NO.158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep9')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/php4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS NO.21</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,699</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pep10')">
+                    <img class="blend-multiply" src="assets/perfumes_t_primavera/php5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">NOUR AL KHULOUD</p>
+                <p>Eal rs panten-tizarifinntaner</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>         
+        </section>
+
+  
+        <!-- SECCIONES POR PERFUMES-PRIMAVERA_________________________________________________________________________________________________________________________________ -->        
+        <section id="pep1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FLEUR ECLAT</p>
+                <p>Parfum printanier</p>
+                <p class="precio">$5,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AURA PRINTANIERE</p>
+                <p>Parfum de lux</p>
+                <p class="precio">$6,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ECLAT DE ROSE</p>
+                <p>Parfum du printemps</p>
+                <p class="precio">$4,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$8,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/pmp5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/php1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL HARAMAIN AMBER OUD ROUGE</p>
+                <p>Oud al-fares-elixir printanier</p>
+                <p class="precio">$8,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/php2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep8" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL NO.158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/php3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep9" class="seccion">
+            <div class="estilo_info_temp">
+                 <p class="nombre_p temporada_info">CRYSTAL MOMENTS NO.21</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,699</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/php4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pep10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">NOUR AL KHULOUD</p>
+                <p>Eal rs panten-tizarifinntaner</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_primavera/php5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+
+        <!-- SECCION VERANO_________________________________________________________________________________________________________________________________ -->
+        <section id="verano" class="seccion">
+        <h2 class="titulos">Verano</h2>
+        <p>Descrube la coleccion de esencias exclusivas que capturan la esencia del verano: <br>
+            frescura,libertad y sotisficacion .perfumes diseñados para mujeres y <br> hombres que viven la vida con estilo</p>
+        <h2 class="titulos">Dama</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev1')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/pmv1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">NOCTURNE ORIENTALE</p>
+                <p>Eau de parfum nuit</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev2')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/pmv2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ROSE DU DESERT</p>
+                <p>Nour al-sayf elinir sendiel</p>
+                <p class="precio">$6,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev3')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/pmv3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AQUAFLOR</p>
+                <p>Eau de parfum amber soiree</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev4')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/pmv4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CM NO.111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev5')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/pmv5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS WOMAN 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>        
+
+        <h2 class="titulos">Caballero</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev6')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/phv1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">NOCTURE ESTIVAL</p>
+                <p>Ebied vird-Eau de parfum</p>
+                <p class="precio">$8,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev7')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/phv2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">OCEANIC BREEZE</p>
+                <p>Eau de parfum d'ete</p>
+                <p class="precio">$5,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev8')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/phv3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CM SOLSTICE RADIEUX 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev9')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/phv4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL-MAJEED AL-SAYF</p>
+                <p>Perfum de lune-nuit eau de parsum</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pev10')">
+                    <img class="blend-multiply" src="assets/perfumes_t_verano/phv5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">BOIS DE NUIT</p>
+                <p>Perfum de luse-vagues eau parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>          
+        </section>
+        
+        <!-- SECCIONES POR PERFUMES-VERANO_________________________________________________________________________________________________________________________________ -->        
+        <section id="pev1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">NOCTURNE ORIENTALE</p>
+                <p>Eau de parfum nuit</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/pmv1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ROSE DU DESERT</p>
+                <p>Nour al-sayf elinir sendiel</p>
+                <p class="precio">$6,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/pmv2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AQUAFLOR</p>
+                <p>Eau de parfum amber soiree</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/pmv3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CM NO.111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$7,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/pmv4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p">CRYSTAL MOMENTS WOMAN 158</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/pmv5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">NOCTURE ESTIVAL</p>
+                <p>Ebied vird-Eau de parfum</p>
+                <p class="precio">$8,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/phv1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">OCEANIC BREEZE</p>
+                <p>Eau de parfum d'ete</p>
+                <p class="precio">$5,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/phv2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev8" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CM SOLSTICE RADIEUX 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/phv3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev9" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL-MAJEED AL-SAYF</p>
+                <p>Perfum de lune-nuit eau de parsum</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/phv4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pev10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">BOIS DE NUIT</p>
+                <p>Perfum de luse-vagues eau parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_verano/phv5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+
+        <!-- SECCION OTOÑO_________________________________________________________________________________________________________________________________ -->
+        <section id="otoño" class="seccion">
+        <h2 class="titulos">Otoño</h2>
+        <p>Descrube la esencia del otoño en cada gota.Nuestros perfumes exclusivos <br> capturan la calidez de las hojas
+            que caen,la frescurande la lluvia y la <br> sotisficacion de la noche ,creando aromas que evocan la magia de esta estacion.
+        </p>
+        <h2 class="titulos">Dama</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo6')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pmo1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FARDOS AL-KHURIF</p>
+                <p>Parfum de luxe elixirr sensuel</p>
+                <p class="precio">$7,599</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo7')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pmo2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ABIR AL-KHURIF</p>
+                <p>Elixir d'automnc-parfum d'exspection</p>
+                <p class="precio">$5,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo8')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pmo3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FEERIE D'FEMME</p>
+                <p>Parfum de luxe-elixir ambre</p>
+                <p class="precio">$6,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo9')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pmo4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">HARMONIE AUTOMNALE</p>
+                <p>Perfum d'exepetion</p>
+                <p class="precio">$5,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo10')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pmo5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ATOMNE ECLAT</p>
+                <p>Eau de parfum flemr feminin</p>
+                <p class="precio">$4,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>        
+
+        <h2 class="titulos">Caballero</h2>
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo1')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pho1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL-MAJD AL-ABADI</p>
+                <p>Parfum de luxe-ambre noir</p>
+                <p class="precio">$7,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo2')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pho2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AL-FAKHR AL-ABYAD</p>
+                <p>Parfum de ilase-oud hams</p>
+                <p class="precio">$6,499</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo3')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pho3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS ESSENCE VIRILE</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$8,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo4')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pho4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS OMBRE D'AUTOMINE</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peo5')">
+                    <img class="blend-multiply" src="assets/perfumes_t_otono/pho5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AUTOMNE NOIR</p>
+                <p>Eau de parfum elixir viril</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>          
+        </section>
+
+        <!-- SECCIONES POR PERFUMES-OTOÑO_________________________________________________________________________________________________________________________________ -->        
+        <section id="peo1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL-MAJD AL-ABADI</p>
+                <p>Parfum de luxe-ambre noir</p>
+                <p class="precio">$7,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pho1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AL-FAKHR AL-ABYAD</p>
+                <p>Parfum de ilase-oud hams</p>
+                <p class="precio">$6,499</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pho2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS ESSENCE VIRILE</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$8,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pho3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS OMBRE D'AUTOMINE</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pho4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AUTOMNE NOIR</p>
+                <p>Eau de parfum elixir viril</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pho5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FARDOS AL-KHURIF</p>
+                <p>Parfum de luxe elixirr sensuel</p>
+                <p class="precio">$7,599</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pmo1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ABIR AL-KHURIF</p>
+                <p>Elixir d'automnc-parfum d'exspection</p>
+                <p class="precio">$5,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pmo2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo8" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FEERIE D'FEMME</p>
+                <p>Parfum de luxe-elixir ambre</p>
+                <p class="precio">$6,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pmo3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo9" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">HARMONIE AUTOMNALE</p>
+                <p>Perfum d'exepetion</p>
+                <p class="precio">$5,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pmo4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peo10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ATOMNE ECLAT</p>
+                <p>Eau de parfum flemr feminin</p>
+                <p class="precio">$4,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_t_otono/pmo5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+
+        <!-- ___________________________________________________________________________ -->
+
+        <!-- SECCION DAMA_________________________________________________________________________________________________________________________________ -->
+        <section id="dama" class="seccion">
+        <h2 class="titulos">Dama</h2>
+        <p>Bienvenidos a nuestra seleccion de perfumes de dama,donde la feminidad <br> y la sotisficacion se unen en cada nota.
+            Explora nuestras fragancias exquisitas y <br> encuentra la que mejor reflege tu personalidad y estilo.
+        </p>
+
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu1')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AURORA</p>
+                <p>Eau de parfum</p>
+                <p class="precio">$5,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu2')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS FLORAL 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu3')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">HOURIYAT AL-WARD</p>
+                <p>Eau de parfum florale</p>
+                <p class="precio">$1000000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu4')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">LA CHIC FEMININ</p>
+                <p>Essence de rartum floral musk</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu5')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">AURA POURPRE</p>
+                <p>Essences de parfum-bois mystique</p>
+                <p class="precio">$4,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P6 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu6')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm6.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">JARDIN DES MYSTERES</p>
+                <p>Eau de parfum-ambre floral</p>
+                <p class="precio">$7,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P7 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu7')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm7.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">JARDIN DES REVES</p>
+                <p>Eau de parfum floral</p>
+                <p class="precio">$5,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P8 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu8')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm8.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FLEUR ETERNELLE</p>
+                <p>Eau de parfum eud reveld</p>
+                <p class="precio">$4,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P9 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu9')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm9.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">DAISY BLISS</p>
+                <p>Eau de parfum elegance oud</p>
+                <p class="precio">$6,5000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>     
+        
+        <div class="perfumes">
+            <!-- P10 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu10')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm10.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">NUMERO QUATARE</p>
+                <p>Eau de parfum essences aldehyde</p>
+                <p class="precio">$5,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P11 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu11')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm11.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">LA CLASSIQUE</p>
+                <p>Eau de parfum essences aldehyde</p>
+                <p class="precio">$7,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P12 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('pemu12')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pm12.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRYSTAL MOMENTS ECLAT111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div> 
+        
+        <div class="perfumes">
+            <!-- P13 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peu1')">
+                    <img class="blend-multiply" src="assets/perfumes_mujer/pu1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">L'EPURE NEUTRE</p>
+                <p>Essences de parfum musc boise citrus</p>
+                <p class="precio">$5,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+
+        </div>          
+        </section>  
+        
+        <!-- SECCIONES POR PERFUMES-DAMA_________________________________________________________________________________________________________________________________ -->        
+        <section id="pemu1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AURORA</p>
+                <p>Eau de parfum</p>
+                <p class="precio">$5,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS FLORAL 111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">HOURIYAT AL-WARD</p>
+                <p>Eau de parfum florale</p>
+                <p class="precio">$1000000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">LA CHIC FEMININ</p>
+                <p>Essence de rartum floral musk</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">AURA POURPRE</p>
+                <p>Essences de parfum-bois mystique</p>
+                <p class="precio">$4,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">JARDIN DES MYSTERES</p>
+                <p>Eau de parfum-ambre floral</p>
+                <p class="precio">$7,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm6.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">JARDIN DES REVES</p>
+                <p>Eau de parfum floral</p>
+                <p class="precio">$5,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm7.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu8" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FLEUR ETERNELLE</p>
+                <p>Eau de parfum eud reveld</p>
+                <p class="precio">$4,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm8.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu9" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">DAISY BLISS</p>
+                <p>Eau de parfum elegance oud</p>
+                <p class="precio">$6,5000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm9.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">NUMERO QUATARE</p>
+                <p>Eau de parfum essences aldehyde</p>
+                <p class="precio">$5,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm10.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu11" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">LA CLASSIQUE</p>
+                <p>Eau de parfum essences aldehyde</p>
+                <p class="precio">$7,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm11.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="pemu12" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRYSTAL MOMENTS ECLAT111</p>
+                <p>Eau parfum crystal nights</p>
+                <p class="precio">$5,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pm12.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>    
+        
+        
+
+        <section id="peu1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">L'EPURE NEUTRE</p>
+                <p>Essences de parfum musc boise citrus</p>
+                <p class="precio">$5,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_mujer/pu1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>  
+
+        <!-- SECCION CABALLERO_________________________________________________________________________________________________________________________________ -->
+        <section id="caballero" class="seccion">
+        <h2 class="titulos">Caballero</h2>
+        <p>Descubre la esencia de la mascunilidad en nuestras fragancias. <br>
+        Refresca tu estilo con nuestros perfumes diseñados para el hombre moderno</p>
+
+        <div class="perfumes">
+            <!-- P1 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho1')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">VERIDIAN</p>
+                <p>Eau de parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P2 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho2')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph2.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">ZAHRAT AL-LAYL</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P3 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho3')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph3.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CELESTIA</p>
+                <p>Eag de pardille</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P4 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho4')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph4.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FORET NOCTURNE</p>
+                <p>Essences de parfum bois vert</p>
+                <p class="precio">$8,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P5 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho5')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph5.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">TERRE VERTE</p>
+                <p>Essences de parfum boise herbeux</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P6 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho6')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph6.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CIEL AZUR</p>
+                <p>Essences de parfum aquarttue boise</p>
+                <p class="precio">$6,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <div class="perfumes">
+            <!-- P7 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho7')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph7.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">VOLCANIC DEPTHS</p>
+                <p>Eau de parfum bois incende</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P8 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho8')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph8.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">MASA'EM YALQAM</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$8,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P9 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho9')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph9.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">RASASI LA YUQAWAM</p>
+                <p>Oud elixir eau de parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div>     
+        
+        <div class="perfumes">
+            <!-- P10 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho10')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph10.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">L'HOMME NOIR</p>
+                <p>Essence de parfum bois intense</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P11 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho11')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph11.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">FORCE IRRESISTIBLE</p>
+                <p>Eau de parfum boise cuire</p>
+                <p class="precio">$5,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P12 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho12')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph12.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">OMBRE INTENSE</p>
+                <p>Eau de parfum epice fume</p>
+                <p class="precio">$8,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+        </div> 
+        
+        <div class="perfumes">
+            <!-- P13 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho13')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph13.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">TERRA INCOGNITA</p>
+                <p>Eau de toilette</p>
+                <p class="precio">$9,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P14 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho14')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph14.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">KHOLOOD</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$6,500</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>   
+            <!-- P15 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho15')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph15.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">CRIMSON FURY</p>
+                <p>Eau de parfum spiced amber</p>
+                <p class="precio">$7,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>                     
+        </div>        
+        <div class="perfumes">
+            <!-- P16 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peho16')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/ph16.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">LUNARIS</p>
+                <p>Eau de parfum nocturne</p>
+                <p class="precio">$10,000</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>
+            <!-- P17 -->
+            <div class="perfume">
+                <button class="perfume_boton" onclick="mostrarSeccion('peu1')">
+                    <img class="blend-multiply" src="assets/perfumes_hombre/pu1.jpg" alt="Lunaris" width="350">
+                </button>
+                <p class="nombre_p">L'EPURE SONDER</p>
+                <p>Eau de parfum citrus</p>
+                <p class="precio">$6,999</p>
+                <button class="perfume_carrito">Añadir al Carrito</button>
+            </div>                     
+        </div>       
+              
+        </section>  
+        <!-- SECCIONES POR PERFUMES-CABALLERO_________________________________________________________________________________________________________________________________ -->        
+        <section id="peho1" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">VERIDIAN</p>
+                <p>Eau de parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph1.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho2" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">ZAHRAT AL-LAYL</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph2.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho3" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CELESTIA</p>
+                <p>Eag de pardille</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph3.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho4" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FORET NOCTURNE</p>
+                <p>Essences de parfum bois vert</p>
+                <p class="precio">$8,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph4.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho5" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">TERRE VERTE</p>
+                <p>Essences de parfum boise herbeux</p>
+                <p class="precio">$6,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph5.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho6" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CIEL AZUR</p>
+                <p>Essences de parfum aquarttue boise</p>
+                <p class="precio">$6,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph6.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho7" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">VOLCANIC DEPTHS</p>
+                <p>Eau de parfum bois incende</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph7.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho8" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">MASA'EM YALQAM</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$8,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph8.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho9" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">RASASI LA YUQAWAM</p>
+                <p>Oud elixir eau de parfum</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph9.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho10" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">L'HOMME NOIR</p>
+                <p>Essence de parfum bois intense</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph10.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho11" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">FORCE IRRESISTIBLE</p>
+                <p>Eau de parfum boise cuire</p>
+                <p class="precio">$5,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph11.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho12" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">OMBRE INTENSE</p>
+                <p>Eau de parfum epice fume</p>
+                <p class="precio">$8,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph12.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho13" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">TERRA INCOGNITA</p>
+                <p>Eau de toilette</p>
+                <p class="precio">$9,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph13.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>
+        <section id="peho14" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">KHOLOOD</p>
+                <p>Eau de parfum oriental</p>
+                <p class="precio">$6,500</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph14.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>     
+        <section id="peho15" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">CRIMSON FURY</p>
+                <p>Eau de parfum spiced amber</p>
+                <p class="precio">$7,999</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph15.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>     
+        <section id="peho16" class="seccion">
+            <div class="estilo_info_temp">
+                <p class="nombre_p temporada_info">LUNARIS</p>
+                <p>Eau de parfum nocturne</p>
+                <p class="precio">$10,000</p>
+                <button class="btn_per_sec">Añadir al Carrito</button>
+            </div>
+            <img class="blend-multiply" src="assets/perfumes_hombre/ph16.jpg" alt="Perfume de Temporada Hombre" width="500">             
+        </section>                                                                                                                                  
+        
+        <!-- SECCION NOSOTROS_________________________________________________________________________________________________________________________________ -->
+        <section id="nosotros" class="seccion info">
+        <h1 class="titulos">Crystal Moments by CM</h1>
+        <br>
+        <h2 class="titulos">Una Historia de Elegancia y Sofisticación</h2>
+        <p>En Crystal Moments by CM, nos enorgullece ser una de las empresas líderes en la creación de perfumes de alta calidad y elegancia, que capturan la esencia de la sofisticación y el lujo. Nuestra misión es ofrecer a nuestros clientes una experiencia única y memorable a través de nuestras fragancias exclusivas, diseñadas para reflejar la personalidad y el estilo de cada individuo.</p>
+        <br>
+        <h2 class="titulos">Nuestra Historia</h2>
+        <p>Fundada con la pasión por crear perfumes que inspiren y cautiven, Crystal Moments by CM ha crecido hasta convertirse en una marca reconocida por su excelencia y compromiso con la calidad. Nuestro equipo de expertos en perfumería trabaja incansablemente para crear fragancias que sean auténticas, sofisticadas y elegantes, utilizando solo los mejores ingredientes y técnicas de perfumería.</p>
+        <br>
+        <h2 class="titulos">Nuestras Colecciones</h2>
+        <p>En Crystal Moments by CM, ofrecemos una amplia variedad de colecciones de perfumes para satisfacer los gustos y preferencias de nuestros clientes. Nuestras colecciones incluyen:
+        - Colección de Temporada: Fragancias que capturan la esencia de cada estación del año.
+        - Colección de Parejas: Perfumes diseñados para compartir con la persona que amas.
+        - Colección Exclusiva: Nuestros perfumes más lujosos y elegantes, diseñados para aquellos que buscan una experiencia única y memorable. Estos perfumes exclusivos se encuentran en la página inicial de nuestra web.
+        - Colección de  Perfumes Diferentes: Una selección de  fragancias únicas y deliciosas.</p>
+        <br>
+        <h2 class="titulos">Nuestros Perfumes</h2>
+        <p>En Crystal Moments by CM, nos enorgullece ser una de las empresas líderes en la creación de perfumes de alta calidad y elegancia, que capturan la esencia de la sofisticación y el lujo. Nuestra misión es ofrecer a nuestros clientes una experiencia única y memorable a través de nuestras fragancias exclusivas, diseñadas para reflejar la personalidad y el estilo de cada individuo.</p>
+
+        <br>
+        <h2 class="titulos">Ubicaciones</h2>
+        <p>Nuestra empresa solo cuenta con una sucursal para ventas físicas y esta ubicada en: </p>
+        <iframe
+        class="blend-multiply "
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.606383763088!2d2.329402675490971!3d48.865715800192184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fcc3a555e2b%3A0x79d0e225225ede1a!2sParfums%20Dusita!5e0!3m2!1ses!2smx!4v1763050017528!5m2!1ses!2smx" 
+            width="600" height="450" 
+            style="border:0;" 
+            allowfullscreen="" l
+            oading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>            
+        </section>    
+                  
+        <script src="assets/script.js"></script>
+    </main>
+    <aside id="settings-bar">
+        <div class="head">
+            <h1 class="titulos">Carrito</h1>
+            <button onclick="toggleSettingsBar()" class="icono_aside"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 18v-2a4 4 0 0 0-4-4H4"/><path d="m9 17l-5-5l5-5"/></g></svg></button>
+        </div>
+
+        <br>
+        
+        <form action="">
+            <fieldset id="inicio_secion">
+                <h2 class="titulos" id="inicio_titulo">Inicio de Sesión</h2>
+
+                <p id="leyenda">Es necesario iniciar sesión para realizar una compra</p>
+                <br>
+                <br>
+
+                <label for="name">Nombre/Sobrenombre:</label><br>
+                <input type="text" id="name" name="name_sobrenombre" required><br><br>
+
+                <label for="email">Gmail:</label><br>
+                <input type="email" id="email" name="email_usuario" required><br><br>
+
+                <label for="password">Contraseña:</label><br>
+                <input type="password" id="password" name="password_usuario" required><br><br>
+
+                <button type="button" id="registrar" class="aside_butt">Registrar</button>
+            </fieldset>
+        </form> 
+        <br><br><br>
+
+        <table id="carrito" class="hidden">
+            <thead>
+                <tr>
+                    <th>Nombre Perfume</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table> 
+        
+        <div id="carrito-resumen" class="hidden">
+            <h3 id="total-carrito">Total: $0.00</h3>
+        </div>
+
+        <button class="aside_butt hidden" id="btn-comprar" onclick="comprar()">Comprar</button>
+
+    </aside>
+    <footer>
+        <p>Cbtis 225 | Marlin del Carmen Enriquez Pérez | Camila del Carmen Pacheco Durán | 5°B Programación</p>
+    </footer>
+
+    <!-- Esta en HTML para que se ejecute después de que se haya cargado el cuerpo del documento.-->
+    <!--Carga la página hasta el inicio-->
+    <script>
+    // Se ejecuta tan pronto como el DOM está listo
+    document.addEventListener('DOMContentLoaded', function() {
+        
+        // 1. Limpia el historial de navegación para evitar que el navegador restaure el scroll.
+        // Esto es lo que rompe la persistencia.
+        if (history.scrollRestoration) {
+            history.scrollRestoration = 'manual';
+        }
+        
+        // 2. Ejecuta el scroll después de un pequeño retraso para asegurar que se aplica en último lugar.
+        setTimeout(function() {
+            window.scrollTo(0, 0); 
+            // También puedes usar: document.body.scrollIntoView({ block: 'start' });
+        }, 50); // Un pequeño retraso de 50ms para asegurar la ejecución final
+    });
+</script>
+
+</body>
+
+</html>
